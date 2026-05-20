@@ -1,0 +1,22 @@
+{
+  "name": "lab6db",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "prisma:pull": "prisma db pull",
+    "prisma:studio": "prisma studio",
+    "test:prisma": "node scripts/test-prisma.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "dotenv": "^17.4.2",
+    "prisma": "^6.19.0"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.0"
+  }
+}
